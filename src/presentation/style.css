@@ -1,0 +1,416 @@
+/*bPLAYER VIEW */
+
+#player-view {
+    -fx-background-color: linear-gradient(to bottom, #f0f0fa, #9f9fe2);
+    -fx-padding: 15;
+}
+
+/* LAYOUT BLOCKS */
+
+#top-bar {
+    -fx-alignment: top-center;
+    -fx-spacing: 10;
+    -fx-padding: 5 15;
+}
+
+#center-box {
+    -fx-alignment: center;
+    -fx-spacing: 15;
+}
+
+#bottom-box {
+    -fx-alignment: center;
+    -fx-padding: 10 0;
+}
+
+.control-ui {
+    -fx-spacing: 12;
+    -fx-alignment: center;
+}
+
+/* TIME VIEW (PROGRESS) */
+
+#time-view {
+    -fx-alignment: center;
+    -fx-spacing: 10;
+    -fx-padding: 5 15 5 15;
+    -fx-border-radius: 15;
+    -fx-background-radius: 15;
+}
+
+#time-view .slider {
+    -fx-control-inner-background: #341C6C;
+}
+
+#time-view .slider .thumb {
+    -fx-background-color: #9771F0;
+    -fx-background-radius: 50%;
+    -fx-border-width: 5px;
+    -fx-pref-width: 14px;
+    -fx-pref-height: 14px;
+}
+
+#time-view .slider .track {
+    -fx-background-color: #dadada;
+    -fx-background-insets: 0;
+    -fx-background-radius: 7;
+}
+
+#time-view .label {
+    -fx-text-fill: #1d1d1d;
+    -fx-font-weight: bold;
+    -fx-font-size: 12pt;
+    -fx-padding: 0 5 0 5;
+}
+
+/* LABEL UI */
+
+.label-ui {
+    -fx-alignment: center;
+    -fx-spacing: 5;
+}
+
+.label-ui .song-title {
+    -fx-text-fill: #1b1b1b;
+    -fx-font-size: 18pt;
+    -fx-font-weight: bold;
+}
+
+.label-ui .performer-name {
+    -fx-text-fill: #444444;
+    -fx-font-size: 12pt;
+}
+
+/* ICON BUTTONS */
+
+.icon-button {
+    -fx-min-width: 40;
+    -fx-min-height: 40;
+    -fx-background-color: transparent;
+    -fx-background-repeat: no-repeat;
+    -fx-background-size: 40 40;
+    -fx-background-position: center;
+    -fx-cursor: hand;
+    -fx-opacity: 0.9;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.5), 5, 0.2, 0, 2);
+}
+
+.icon-button:hover {
+    -fx-opacity: 1.0;
+    -fx-scale-x: 1.1;
+    -fx-scale-y: 1.1;
+}
+
+/* PLAY / PAUSE */
+
+#play-button.play {
+    -fx-background-image: url("file:assets/play.png");
+}
+
+#play-button:hover.play {
+    -fx-background-image: url("file:assets/playHOVER.png");
+}
+
+#play-button.pause {
+    -fx-background-image: url("file:assets/pause.png");
+}
+
+#play-button:hover.pause {
+    -fx-background-image: url("file:assets/pauseHOVER.png");
+}
+
+/* NEXT / BACK */
+
+#next-button.next {
+    -fx-background-image: url("file:assets/next.png");
+}
+
+#next-button:hover.next {
+    -fx-background-image: url("file:assets/nextHOVER.png");
+}
+
+#back-button.back {
+    -fx-background-image: url("file:assets/back.png");
+}
+
+#back-button:hover.back {
+    -fx-background-image: url("file:assets/backHOVER.png");
+}
+
+/* REPEAT */
+
+#repeat-button.repeatOFF {
+    -fx-background-image: url("file:assets/repeatOFF.png");
+}
+
+#repeat-button.repeatON {
+    -fx-background-image: url("file:assets/repeatON.png");
+}
+
+#repeat-button:hover.repeatOFF,
+#repeat-button:hover.repeatON {
+    -fx-background-image: url("file:assets/repeatHOVER.png");
+}
+
+/* SHUFFLE*/
+
+#schuffle-button.schuffleOFF {
+    -fx-background-image: url("file:assets/schuffleOFF.png");
+}
+
+#schuffle-button.schuffleON {
+    -fx-background-image: url("file:assets/schuffleON.png");
+}
+
+#schuffle-button:hover.schuffleOFF,
+#schuffle-button:hover.schuffleON {
+    -fx-background-image: url("file:assets/schuffleHOVER.png");
+}
+
+/* OPEN PLAYLIST / TRACKLIST */
+
+#open-playlist-button.icon-button {
+    -fx-background-image: url("file:assets/openplaylist.png");
+    -fx-background-repeat: no-repeat;
+    -fx-background-size: 50 50;
+    -fx-background-color: transparent;
+}
+
+#open-playlist-button.icon-button:hover {
+    -fx-background-image: url("file:assets/openplaylistHOVER.png");
+}
+
+#open-tracklist-button.icon-button {
+    -fx-background-image: url("file:assets/addsong.png");
+    -fx-background-repeat: no-repeat;
+    -fx-background-size: 50 50;
+    -fx-background-color: transparent;
+}
+
+#open-tracklist-button.icon-button:hover {
+    -fx-background-image: url("file:assets/addsongHOVER.png");
+}
+
+/* COVER*/
+
+.cover-ui {
+    -fx-padding: 20;
+}
+
+.cover-image {
+    -fx-background-radius: 30;
+    -fx-border-radius: 30;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.45), 35, 0.35, 0, 12);
+}
+
+/* PLAYLIST VIEW */
+
+#playlist-view {
+    -fx-background-color: linear-gradient(to bottom, #f0f0fa, #9f9fe2);
+    -fx-padding: 15;
+}
+
+#playlist-top-bar {
+    -fx-alignment: center-left;
+    -fx-spacing: 15;
+    -fx-padding: 10;
+}
+
+/* TRACK LIST */
+
+.track-cell {
+    -fx-background-color: transparent;
+    -fx-padding: 10;
+}
+
+.track-cell:hover {
+    -fx-background-color: rgba(151, 113, 240, 0.25);
+    -fx-background-radius: 12;
+}
+
+.track-cell:selected {
+    -fx-background-color: rgba(151, 113, 240, 0.45);
+    -fx-background-radius: 12;
+}
+
+.track-title {
+    -fx-font-size: 14pt;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1b1b1b;
+}
+
+.track-artist {
+    -fx-font-size: 11pt;
+    -fx-text-fill: #444;
+}
+
+.track-duration {
+    -fx-font-size: 11pt;
+    -fx-text-fill: #222;
+}
+
+/* LIST VIEW TRANSPARENT */
+
+.list-view,
+.list-view .virtual-flow,
+.list-view .virtual-flow .clipped-container,
+.list-cell,
+.list-cell:empty,
+.list-view .scroll-pane,
+.list-view .scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
+
+.list-view {
+    -fx-padding: 10;
+}
+
+/* BACK BUTTON 2*/
+
+#back-button2 {
+    -fx-background-image: url("file:assets/back2.png");
+}
+
+#back-button2:hover {
+    -fx-background-image: url("file:assets/back2HOVER.png");
+}
+
+/* VOLUME BUTTON*/
+
+#volume-button.icon-button {
+    -fx-background-image: url("file:assets/volume.png");
+    -fx-background-repeat: no-repeat;
+    -fx-background-size: 40 40;
+}
+
+#volume-button.icon-button:hover {
+    -fx-background-image: url("file:assets/volumeHOVER.png");
+}
+
+#volume-button.muted {
+    -fx-background-image: url("file:assets/volumemute.png");
+}
+
+#volume-button.muted:hover {
+    -fx-background-image: url("file:assets/volumemuteHOVER.png");
+}
+
+/* PLAYLIST COMBOBOX*/
+
+/* ComboBox */
+#playlist-view .combo-box {
+    -fx-background-color: rgba(255,255,255,0.35);
+    -fx-background-radius: 14;
+    -fx-border-radius: 14;
+    -fx-border-color: rgba(0,0,0,0.15);
+    -fx-font-size: 13pt;
+    -fx-font-weight: bold;
+    -fx-padding: 4 10;
+}
+
+/* text augewählt */
+#playlist-view .combo-box .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #1b1b1b;
+    -fx-alignment: CENTER;
+}
+
+/* arrow */
+#playlist-view .combo-box .arrow-button {
+    -fx-background-color: transparent;
+}
+
+#playlist-view .combo-box .arrow {
+    -fx-background-color: #341C6C;
+}
+
+/* Hover ComboBox */
+#playlist-view .combo-box:hover {
+    -fx-background-color: rgba(255,255,255,0.55);
+}
+
+/* COMBOBOX POPUP */
+
+.combo-box-popup .list-view {
+    -fx-background-color: rgba(240,240,250,0.95);
+    -fx-background-radius: 14;
+    -fx-padding: 6;
+}
+
+/* linstenelementen */
+.combo-box-popup .list-cell {
+    -fx-padding: 8 12;
+    -fx-background-radius: 10;
+}
+
+/* Hover */
+.combo-box-popup .list-cell:hover {
+    -fx-background-color: rgba(151, 113, 240, 0.35);
+}
+
+/* Selected */
+.combo-box-popup .list-cell:selected {
+    -fx-background-color: rgba(151, 113, 240, 0.55);
+}
+
+/* PLAYLIST DIALOG*/
+
+/* hintergrund*/
+.playlist-dialog-pane {
+    -fx-background-color: linear-gradient(to bottom, #f0f0fa, #9f9fe2);
+    -fx-background-radius: 22;
+    -fx-border-radius: 22;
+    -fx-padding: 15;
+    -fx-effect: dropshadow(
+        gaussian,
+        rgba(0,0,0,0.45),
+        25,
+        0.35,
+        0,
+        8
+    );
+}
+
+/* Header */
+.playlist-dialog-pane .header-panel {
+    -fx-background-color: transparent;
+}
+
+.playlist-dialog-pane .header-panel .label {
+    -fx-text-fill: #1b1b1b;
+    -fx-font-size: 15pt;
+    -fx-font-weight: bold;
+}
+
+/* Content */
+.playlist-dialog-content .label {
+    -fx-text-fill: #1b1b1b;
+    -fx-font-size: 12pt;
+    -fx-font-weight: bold;
+}
+
+/* DIALOG BUTTONS */
+
+.playlist-dialog-pane .button-bar .button {
+    -fx-background-radius: 16;
+    -fx-font-size: 12pt;
+    -fx-font-weight: bold;
+    -fx-padding: 8 18;
+    -fx-cursor: hand;
+}
+
+/* Default button */
+.playlist-dialog-pane .button-bar .button:default {
+    -fx-background-color: #9771F0;
+    -fx-text-fill: white;
+}
+
+/* Cancel button */
+.playlist-dialog-pane .button-bar .button:cancel {
+    -fx-background-color: rgba(0,0,0,0.15);
+}
+
+/* Hover */
+.playlist-dialog-pane .button-bar .button:hover {
+    -fx-opacity: 0.9;
+}

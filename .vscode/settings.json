@@ -1,0 +1,28 @@
+{
+    "java.project.sourcePaths": [
+        "src"
+    ],
+    "java.project.outputPath": "bin",
+    "java.project.referencedLibraries": [
+        "d:\\prog_java\\mp3_player_\\MP3Player\\lib\\javafx-sdk-25.0.1\\lib\\jfx.incubator.richtext.jar",
+        "d:\\prog_java\\mp3_player_\\MP3Player\\lib\\mp3ui.jar",
+        "d:\\prog_java\\mp3_player_\\MP3Player\\lib\\javafx-sdk-25.0.1\\lib\\javafx.graphics.jar",
+        "d:\\prog_java\\mp3_player_\\MP3Player\\lib\\javafx-sdk-25.0.1\\lib\\jfx.incubator.input.jar",
+        "d:\\prog_java\\mp3_player_\\MP3Player\\lib\\javafx-sdk-25.0.1\\lib\\javafx.controls.jar",
+        "d:\\prog_java\\mp3_player_\\MP3Player\\lib\\eia_simpleminim_v2.jar",
+        "d:\\prog_java\\mp3_player_\\MP3Player\\lib\\jsminim.jar",
+        "d:\\prog_java\\mp3_player_\\MP3Player\\lib\\mp3agic.jar",
+        "d:\\prog_java\\mp3_player_\\MP3Player\\lib\\tritonus_share.jar",
+        "d:\\prog_java\\mp3_player_\\MP3Player\\lib\\javafx-sdk-25.0.1\\lib\\javafx.web.jar",
+        "d:\\prog_java\\mp3_player_\\MP3Player\\lib\\javafx-sdk-25.0.1\\lib\\javafx.swing.jar",
+        "d:\\prog_java\\mp3_player_\\MP3Player\\lib\\jl1.0.1.jar",
+        "d:\\prog_java\\mp3_player_\\MP3Player\\lib\\javafx-sdk-25.0.1\\lib\\javafx.base.jar",
+        "d:\\prog_java\\mp3_player_\\MP3Player\\lib\\javafx-sdk-25.0.1\\lib\\javafx-swt.jar",
+        "d:\\prog_java\\mp3_player_\\MP3Player\\lib\\tritonus_aos.jar",
+        "d:\\prog_java\\mp3_player_\\MP3Player\\lib\\minim.jar",
+        "d:\\prog_java\\mp3_player_\\MP3Player\\lib\\javafx-sdk-25.0.1\\lib\\javafx.fxml.jar",
+        "d:\\prog_java\\mp3_player_\\MP3Player\\lib\\javafx-sdk-25.0.1\\lib\\jdk.jsobject.jar",
+        "d:\\prog_java\\mp3_player_\\MP3Player\\lib\\mp3spi1.9.5.jar",
+        "d:\\prog_java\\mp3_player_\\MP3Player\\lib\\javafx-sdk-25.0.1\\lib\\javafx.media.jar"
+    ]
+}
